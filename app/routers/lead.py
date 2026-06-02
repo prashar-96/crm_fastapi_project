@@ -24,7 +24,7 @@ router = APIRouter(
     tags=["Leads"]
 )
 
-
+# TODO: Redis cache invalidation
 @router.post("/", response_model=LeadResponse)
 def create_lead(
     lead: LeadCreate,
