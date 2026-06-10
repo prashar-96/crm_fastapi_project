@@ -34,3 +34,8 @@ class Lead(Base):
         "Customer",
         back_populates="leads"
     )
+    tasks = relationship(
+        "Task",
+        back_populates="lead"
+    )
+    

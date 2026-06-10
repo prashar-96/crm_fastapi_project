@@ -2,6 +2,8 @@ from fastapi import FastAPI
 from app.database import engine, Base
 from app.models import lead
 from app.routers.lead import router as lead_router
+from app.models import task
+from app.routers.task import router as task_router
 
 from app.models import customer
 from app.routers.customer import router as customer_router
@@ -19,6 +21,7 @@ app.include_router(customer_router)
 app.include_router(auth_router)
 app.include_router(lead_router)
 app.include_router(dashboard_router)
+app.include_router(task_router)
 
 
 @app.get("/")
