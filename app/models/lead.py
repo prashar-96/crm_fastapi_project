@@ -38,4 +38,8 @@ class Lead(Base):
         "Task",
         back_populates="lead"
     )
+    attachments = relationship(
+        "Attachment"
+   )
+    
     
